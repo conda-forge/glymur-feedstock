@@ -1,4 +1,4 @@
-{% set version = "0.14.8" %}
+{% set version = "0.15.0.post2" %}
 
 package:
   name: glymur
@@ -6,8 +6,8 @@ package:
 
 source:
   fn: Glymur-{{ version }}.tar.gz
-  url: https://pypi.org/packages/source/G/Glymur/glymur-{{ version }}.tar.gz
-  sha256: 29ec048e319e8aadede1e30aa9c26dd5dda48769a26a48848fa844bb0b670d42
+  url: https://files.pythonhosted.org/packages/source/G/Glymur/glymur-{{ version }}.tar.gz
+  sha256: 7233e080346372a54b3f22ed293c34c67ea0562819effa4d84c1bfd1a51edbfa
 
 build:
   noarch: python
